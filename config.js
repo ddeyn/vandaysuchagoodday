@@ -46,7 +46,7 @@ const CONFIG = {
     blow: ["Make a wish, then click the candle to blow it out!"],
     angry: ["HEY! The wax is melting! BLOW IT OUT ALREADY!", "I'm not getting younger here! Click the candle!!"],
     done: ["Wish received. Now... one more thing."],
-    box: ["Nine friends left you something. Open them all, take your time."],
+    box: ["Backups friends left you something. Open them all, take your time."],
     farewell: ["That's all from me. Happy birthday, truly.", "Goodbye for now!"],
   },
   // 9 letters: edit freely
@@ -55,7 +55,7 @@ const CONFIG = {
     {"from": "ELBRINS", "title": "Happy Birthday, Van", "text": "عيد ميلاد سعيد يا فان يا أغلى صديقة وأخت\nكل سنة وإنتِ طيبة ومنّورة حياتنا بضحكتك وقلبك الحلو.\nربنا يفرّحك دايماً ويحقق كل أحلامك وأمنياتك.\nأتمنالك سنة مليانة سعادة وصحة ونجاح وأيام حلوة ما تنتهيش.\nيا قمر\nربنا يخليكي ليا ولا يحرمني منك أبداً ✨"},
     {"from": "ba7r", "title": "Happy Birthday, Van", "text": "Happy birthday to a person who didn’t just pass through my life, became one of its pillars and changed its course for the better. It’s rare to have you in my corner, your presence adds a silent strength, clarity and warmth that is impossible to duplicate. My appreciation for you goes deeper than words normally allow, thank you for the unspoken support, the perspective you’ve given me and the indelible mark you’ve left on who I am today. Watching you forge your own path and build remarkable success with such integrity and grace is endlessly inspiring. You’re a truly exceptional human being and I’m profoundly proud of you. “May this next chapter bring you bold victories, enduring peace…”"},
     {"from": "umaru", "title": "Happy Birthday, Van", "text": "hbd van\ni just want u to know how grateful im to have met u. ur genuinely someone i have a lot of respect for and im glad our paths crossed.\ni hope this new year of your life brings u all the happiness, peace, and beautiful moments u deserve. may u achieve everything ur hoping for."},
-    {"from": "D.", "title": "Happy Birthday, Van", "text": "كل سنة وانتي طيبة يارب تقللي العاب زانية (زي قنشن) والحاجات الزنا دي وتلعبي العاب بيك اكتر (زي الترا بيك ولا حاجة)\nاعتقد معرفكيش لمدة طويلة بس حتى فلمدة القصيرة دي انتي بجد انسانة طيبة فشخ\nكل سنة وانتي طيبة اختنا الصغيرة\nHBDDDDD, Hope you get spoiled rotten today."},
+   {"from": "D.", "title": "Happy Birthday, Van", "text": "كل سنة وانتي طيبة يارب تقللي العاب زانية (زي قنشن) والحاجات الزنا دي وتلعبي العاب بيك اكتر (زي الترا بيك ولا حاجة)\nYou joining the backups has genuinelyyyyyyyyyyyyy brought so much joy to all of us. we all love you to bits, and best of luck with your Bacc\nكل سنة وانتي طيبة اختنا الصغيرة HBDDDDDDDDDDDDDDDDDDDDDDDDDDDD"},
     {"from": "Shogan", "title": "Happy Birthday, Van", "text": "كل سنه و انتي طيبه يا فان\nحابب اقول انك من اكتر الناس اللي حبتهم على ديسكورد من ساعت ما عرفتك من اربع سنين تقريبا و انتي بقيتي اختي الصغيره\nالجدعه و بجد بجد ليكي مكانه كبيره في قلبي و احب اعتذر لو كنت بختفي كتير بيكون من غير قصد لاكن لو احتجتيني هكون موجود و سنه سعيده عليكي يافان"},
     {"from": "5pigs", "title": "Happy Birthday, Van", "text": "كل سنة وانتي طيبة يا اباجورة"},
     {"from": "جدك", "title": "Happy Birthday, Van", "text": "كل سنه وانتي طيبه ربنا يجعلها سنه سعيده لحفيدي المفضل ويبعد عنك كل حاجه وحشه ويوفقك فاللي جاي يارب"},
